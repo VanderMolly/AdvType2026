@@ -213,6 +213,20 @@ list-style-type: none;
 }
 
 
+.excerpts a {
+  text-decoration: none;
+}
+
+.excerpts a:hover {
+  text-decoration: none;
+  white-space: nowrap;
+  color: #069cc1;
+}
+
+.excerpts a:focus:not(:focus-visible) {
+  outline: none;
+}
+
 .indent {
     text-indent: 2em;
 }
