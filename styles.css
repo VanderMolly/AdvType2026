@@ -115,6 +115,7 @@ letter-spacing: 1.23rem;
 max-width: 600px;
 margin: 0 auto;  
 padding-top: 2rem;  
+padding-bottom: 2rem; 
 transform: translateX(-15rem);
 }
 
