@@ -83,6 +83,10 @@ margin: 0 auto;
 padding-bottom: 2rem;
 }
 
+.chapter {
+    text-align: center;
+}
+
 #intro {
 text-align: center;
 }
@@ -205,7 +209,7 @@ list-style-type: none;
 }
 
 .highlight {
-    background-color:#01ADB0;
+    background-color:#00dfdf5b;
 }
 
 .indent {
