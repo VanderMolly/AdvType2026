@@ -136,8 +136,8 @@ max-width:  56.25rem;
 margin: 0 auto;    
 text-align: left;
 line-height: 120%;
-padding-top: 3rem;
-padding-bottom: 3rem;
+padding-top: 6rem;
+padding-bottom: 5rem;
 }
 
 .divider{
@@ -240,4 +240,12 @@ align-items: center;
 
 #abtgirl img {
 margin-block: 0;
+}
+
+.pic {
+width: 20rem;
+display: block;
+margin: 0 auto;
+justify-content: center; /* horizontal */
+align-items: center;
 }
