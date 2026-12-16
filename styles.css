@@ -17,10 +17,10 @@ body {
 }
 
 main {
-padding-top: 50px;
+/* padding-top: 50px;
   padding-right: 30px;
   padding-bottom: 50px;
-  padding-left: 80px;
+  padding-left: 80px; */
 }
 
 /*typography*/
@@ -76,6 +76,9 @@ font-style: normal;
 font-weight: 300;
 line-height: normal;
 letter-spacing: 1.23rem;
+max-width: 600px;
+margin: 0 auto;    
+text-align: left;
 }
 
 /* universal styles  */
