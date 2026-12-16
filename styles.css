@@ -17,21 +17,28 @@ body {
 }
 
 /*typography*/
-h1, h2, h3 {
-    color: var(--Dark-Rose, #AD0C70); 
-    padding-left: 5vw;
-    margin-bottom: 2vw;
+h1 {
+color: #005166;
+text-align: center;
+text-wrap-style: pretty;
+font-family: "IBM Plex Serif";
+font-size: 5rem;
+font-style: italic;
+font-weight: 700;
+line-height: 107%; /* 6.42rem */
 }
 
 
 p {
-    max-width: 800px;
-    font-size: 16px;
-    font-style: normal;
-    line-height: 22px; /* 150% */ 
-    padding-left: 5vw;
-    color:#4c082c;
-    margin-bottom: 2vw;
+color: #005166;
+text-wrap-style: pretty;
+font-family: "IBM Plex Serif";
+font-size: 2rem;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+padding-left: 5vw;
+margin-bottom: 2vw;
 }
 
 
