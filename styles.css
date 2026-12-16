@@ -204,6 +204,10 @@ margin: 0 auto;
 list-style-type: none;
 }
 
+.highlight {
+    background-color:#01ADB0;
+}
+
 .indent {
     text-indent: 2em;
 }
