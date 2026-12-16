@@ -16,12 +16,6 @@ body {
    /* overflow-x: hidden; */
 }
 
-main {
-/* padding-top: 50px;
-  padding-right: 30px;
-  padding-bottom: 50px;
-  padding-left: 80px; */
-}
 
 /*typography*/
 h1 {
@@ -35,6 +29,20 @@ font-weight: 700;
 line-height: 107%; /* 6.42rem */
 max-width: 900px;   /* Keeps the block narrower than the screen */
 margin: 0 auto;     /* Centers the block horizontally */
+margin-bottom: 2rem;
+}
+
+h2{
+color: rgba(0, 81, 102, 0.50);
+text-align: center;
+text-wrap-style: pretty;
+font-family: "IBM Plex Mono";
+font-size: 2.25rem;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+max-width: 900px;   /* Keeps the block narrower than the screen */
+margin: 0 auto; 
 }
 
 
@@ -43,14 +51,15 @@ color: #005166;
 text-wrap-style: pretty;
 text-align: center;
 font-family: "IBM Plex Serif";
-font-size: 1rem;
+font-size: 1.5rem;
 font-style: normal;
 font-weight: 400;
 line-height: normal;
 margin-bottom: 2vw;
-max-width: 600px;   /* Keeps the block narrower than the screen */
+max-width:  56.25rem;   /* Keeps the block narrower than the screen */
 margin: 0 auto;     /* Centers the block horizontally */
 text-align: left; 
+margin-bottom: 1rem;
 }
 
 .quote{
@@ -60,7 +69,7 @@ font-family: "IBM Plex Serif";
 font-size: 2rem;
 font-style: italic;
 font-weight: 500;
-max-width: 600px;
+max-width:  56.25rem;
 margin: 0 auto;    
 text-align: left;
 line-height: normal;
@@ -79,6 +88,20 @@ letter-spacing: 1.23rem;
 max-width: 600px;
 margin: 0 auto;    
 text-align: left;
+}
+
+.note{
+margin-top: 2rem;
+margin-bottom: 2rem;
+    color: rgba(0, 81, 102, 0.50);
+text-align: center;
+text-wrap-style: pretty;
+font-family: "IBM Plex Mono";
+font-size: 1.5rem;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+max-width: 40.5rem;
 }
 
 /* universal styles  */
