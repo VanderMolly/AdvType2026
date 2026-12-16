@@ -15,3 +15,31 @@ body {
     max-width: 100%; 
    /* overflow-x: hidden; */
 }
+
+/*typography*/
+h1, h2, h3 {
+    color: var(--Dark-Rose, #AD0C70); 
+    padding-left: 5vw;
+    margin-bottom: 2vw;
+}
+
+
+p {
+    max-width: 800px;
+    font-size: 16px;
+    font-style: normal;
+    line-height: 22px; /* 150% */ 
+    padding-left: 5vw;
+    color:#4c082c;
+    margin-bottom: 2vw;
+}
+
+
+/* universal styles  */
+img{
+    align-self: center;
+    margin-bottom:20px;
+    margin-top:20px;
+    width: 90vw;
+    height: auto;
+}
