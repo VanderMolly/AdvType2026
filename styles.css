@@ -11,6 +11,17 @@ main{
     padding-bottom: 10rem;
 }
 
+
+a:visited {
+  color: #005166;
+   text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+  color: #069cc1;
+}
+
 nav {
 display: flex;
 flex-wrap: nowrap;
@@ -232,10 +243,6 @@ list-style-type: none;
     text-indent: 2em;
 }
 
-a:visited {
-  color: #005166;
-   text-decoration: none;
-}
 
 
 .hide {
