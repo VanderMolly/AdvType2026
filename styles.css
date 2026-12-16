@@ -103,6 +103,7 @@ line-height: normal;
 line-height: normal;
 max-width: 56.25rem;   /* Keeps the block narrower than the screen */
 margin: 0 auto; 
+padding-bottom: 2rem;
 }
 
 p {
