@@ -11,7 +11,7 @@ main{
     padding-bottom: 10rem;
 }
 
-#navbar {
+nav {
 display: flex;
 flex-wrap: nowrap;
 gap: 1.5rem;
@@ -19,7 +19,6 @@ justify-content: center; /* horizontal */
 align-items: center;
 padding-top: 5rem;
 padding-bottom: 5rem;
-z-index: 1000;
 }
 
 nav li {
