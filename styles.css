@@ -236,6 +236,22 @@ a:visited {
   color: #005166;
    text-decoration: none;
 }
+
+
+.hide {
+  display: none;
+}
+
+.ftNote:hover + .hide {
+  display: block;
+  color: red;
+}
+
+.annot{
+    font-weight:300;
+    color: #0052667b;
+}
+
 /* images  */
 img{
     display: block;
